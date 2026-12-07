@@ -1,0 +1,36 @@
+
+{
+  "name": "Ali Barmaki",
+  "headline": "Software Engineering | Computer Science | Artificial Intelligence",
+  "tagline": "Building computational solutions through software engineering and mathematical thinking.",
+  "summary": "Early-career Python developer interested in the intersection of software engineering, computer science, and artificial intelligence. Focused on building practical programming skills while exploring the mathematical and computational foundations of intelligent systems.",
+  "email": "",
+  "github": "https://github.com/Stellarous",
+  "website": "https://stellarous.github.io/ali_barmaki_resume/",
+  "location": "",
+  "interests": [
+    "Artificial Intelligence",
+    "Algorithms and Computational Thinking",
+    "Mathematical Foundations of Computer Science",
+    "Complex Systems",
+    "Computational Modeling",
+    "Financial Markets and Quantitative Research"
+  ],
+  "currently_learning": [
+    "Python Backend Development",
+    "SQL and Database Fundamentals",
+    "Data Structures and Algorithms",
+    "Artificial Intelligence"
+  ],
+  "languages": [
+    {
+      "name": "Persian",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Professional Working Proficiency"
+    }
+  ]
+}
+

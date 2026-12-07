@@ -1,0 +1,35 @@
+
+{
+  "professional_experience": [
+    {
+      "role": "Executive Director",
+      "organization": "SBART",
+      "affiliation": "USERN",
+      "description": "Executive management and organizational coordination at an institute focused on astrobiology and space biology."
+    },
+    {
+      "role": "Co-Founder",
+      "organization": "CONNECT",
+      "affiliation": "Computational Neuroscience and Cognitive Technologies Team, NBIC, University of Tehran",
+      "description": "Co-founded an interdisciplinary team working at the intersection of computational neuroscience and cognitive technologies."
+    },
+    {
+      "role": "Researcher and Data Analyst",
+      "organization": "Neday-e Tose'e-ye Shahrvandan",
+      "description": "Research and data analysis activities within a startup focused on citizen development."
+    },
+    {
+      "role": "Corporate Social Responsibility and Sustainable Development Specialist",
+      "organization": "Tehran Chamber of Commerce",
+      "description": "Professional experience in corporate social responsibility and sustainable development."
+    }
+  ],
+  "research_experience": [
+    {
+      "role": "Research Collaborator",
+      "type": "Thesis and Academic Research",
+      "description": "Contributed to multiple thesis projects involving computational modeling and programming. Specific research topics, methods, and technical contributions to be documented."
+    }
+  ]
+}
+

@@ -1,0 +1,111 @@
+
+{
+  "categories": [
+    {
+      "name": "Programming",
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Working Knowledge",
+          "description": "Writing modular programs using functions, modules, libraries, and object-oriented programming."
+        },
+        {
+          "name": "Object-Oriented Programming",
+          "level": "Working Knowledge",
+          "description": "Understanding and applying classes, objects, encapsulation, and basic OOP principles."
+        },
+        {
+          "name": "Data Structures and Algorithms",
+          "level": "Foundational",
+          "description": "Understanding fundamental data structures and algorithmic concepts."
+        }
+      ]
+    },
+    {
+      "name": "Backend Development",
+      "skills": [
+        {
+          "name": "Flask",
+          "level": "Familiar",
+          "description": "Basic exposure to Python web application development."
+        },
+        {
+          "name": "Django",
+          "level": "Familiar",
+          "description": "Basic familiarity with the Django framework."
+        },
+        {
+          "name": "FastAPI",
+          "level": "Familiar",
+          "description": "Basic exposure to modern Python API development."
+        },
+        {
+          "name": "SQL and Databases",
+          "level": "Foundational",
+          "description": "Currently developing practical knowledge of relational databases and SQL."
+        }
+      ]
+    },
+    {
+      "name": "Data Science and Scientific Computing",
+      "skills": [
+        {
+          "name": "NumPy",
+          "level": "Working Knowledge",
+          "description": "Numerical computing and array-based data manipulation."
+        },
+        {
+          "name": "Matplotlib",
+          "level": "Working Knowledge",
+          "description": "Creating plots and visualizing numerical data."
+        },
+        {
+          "name": "scikit-learn",
+          "level": "Foundational",
+          "description": "Familiarity with machine learning concepts and the scikit-learn ecosystem."
+        },
+        {
+          "name": "Machine Learning",
+          "level": "Foundational",
+          "description": "Theoretical understanding of fundamental machine learning concepts."
+        }
+      ]
+    },
+    {
+      "name": "Tools and Systems",
+      "skills": [
+        {
+          "name": "Git",
+          "level": "Working Knowledge",
+          "description": "Version control, branching, merging, and resolving basic merge conflicts."
+        },
+        {
+          "name": "Linux",
+          "level": "Working Knowledge",
+          "description": "Command-line workflows, shell usage, and basic scripting."
+        }
+      ]
+    },
+    {
+      "name": "Computational and Research Interests",
+      "skills": [
+        {
+          "name": "Multi-Agent Systems",
+          "level": "Foundational",
+          "description": "Understanding of multi-agent system concepts and applications."
+        },
+        {
+          "name": "Game Theory",
+          "level": "Foundational",
+          "description": "Familiarity with strategic interaction, payoff matrices, and game-theoretic reasoning."
+        },
+        {
+          "name": "Computational Modeling",
+          "level": "Foundational",
+          "description": "Interest in modeling complex phenomena using computational methods."
+        }
+      ]
+    }
+  ]
+}
+

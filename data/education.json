@@ -1,0 +1,26 @@
+
+{
+  "formal_education": [
+    {
+      "degree": "Bachelor's Degree",
+      "field": "Law and Judicial Sciences",
+      "institution": "Islamic Azad University, South Tehran Branch",
+      "status": "Completed"
+    }
+  ],
+  "academic_preparation": [
+    {
+      "field": "Theoretical Computer Science",
+      "program": "Graduate Entrance Examination Preparation",
+      "status": "In Progress",
+      "focus_areas": [
+        "Theoretical Foundations of Computer Science",
+        "Discrete Mathematics",
+        "Algorithms",
+        "Mathematical Reasoning"
+      ]
+    }
+  ],
+  "certifications": []
+}
+
